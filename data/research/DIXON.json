@@ -3,7 +3,7 @@
   "company": "Dixon Technologies (India) Ltd",
   "about": "About Dixon Technologies (India) Limited, incorporated in 1993 , is a Electronic Manufacturing Services (EMS) company with operations in the electronic products vertical such as consumer electronics, lighting, home appliance, closed-circuit television cameras (CCTVs), and mobile phones. It also undertakes reverse logistics operations. Besides, it manufactures security surveillance equipment, wearables & audibles, AC-PCBs. Recently, it has entered",
   "source_page": "https://www.screener.in/company/DIXON/consolidated/",
-  "fetched_at": "2026-11-28T03:27:22+05:30",
+  "fetched_at": "2026-12-01T09:19:46+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -76,6 +76,10 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 29 Nov - Dixon schedules analyst/investor meetings on Dec 3-4, ",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65da902c-a983-4348-82f8-5aa6299ed755.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 27 Nov - Dixon held one-on-one investor meeting with BNP Paribas o",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aadf8dbb-e076-4ad2-8073-ac32514666fa.pdf"
     },
@@ -90,10 +94,6 @@
     {
       "label": "Announcement under Regulation 30 (LODR)-Change in Management 24 Nov - Appoints Aruna Jayanthi as Non-Executive Independent Additional Direct",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b67aeb99-3c59-4400-afb3-6fa878acaef4.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 23 Nov - Dixon Technologies held virtual one-on-one investor meeti",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a7322e4c-db56-440d-b959-598efb0d2ad4.pdf"
     }
   ]
 }

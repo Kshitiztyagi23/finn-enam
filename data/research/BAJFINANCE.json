@@ -3,7 +3,7 @@
   "company": "Bajaj Finance Ltd",
   "about": "About Bajaj Finance is mainly engaged in the business of lending. BFL has a diversified lending portfolio across retail, SME and commercial customers with a significant presence in urban and rural India. It also accepts public and corporate deposits and offers variety of financial services products to its customers.(Source : 202003 Annual Report Page No:124) Key Points Business Overview: [1] The company is India's largest private-sector Non-Banki",
   "source_page": "https://www.screener.in/company/BAJFINANCE/consolidated/",
-  "fetched_at": "2026-11-28T03:27:18+05:30",
+  "fetched_at": "2026-12-01T09:19:40+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -66,6 +66,10 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Change in Management 30 Nov - Mathan Babu Kasilingam appointed Group Chief Resilience and Informatio",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=734b7a80-2ba6-4add-9259-fe9c315defd9.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 25 Nov - Bajaj Finance schedules institutional investor group m",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=382a5cb7-2a3d-42ad-bb0e-ba1f7fa27e96.pdf"
     },
@@ -76,10 +80,6 @@
     {
       "label": "Announcement under Regulation 30 (LODR)-Allotment 17 Nov - Bajaj Finance allotted 11.41 crore shares in QIP at ₹1,025, raising about ₹11,700",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a6d81afd-41a5-496e-b6f3-228f23346f39.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Meeting Updates 11 Nov - Bajaj Finance opens QIP on Nov 11, 2026; floor price set at ₹992.25 per sha",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4dc63132-8d0c-4836-b74b-f289525d6384.pdf"
     }
   ]
 }
