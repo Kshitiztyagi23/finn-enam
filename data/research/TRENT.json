@@ -3,7 +3,7 @@
   "company": "Trent Ltd",
   "about": "About Trent Ltd is engaged in retailing of apparels, footwear, accessories, toys, games, food, grocery & non food products through various of its retail formats/ concepts. [1] Key Points Part of Tata Group: [1] The company is a part of the Tata Group with ~37% of group shareholding, 32.5% with Tata Sons Private Ltd & 4.3% with Tata Investment Corporation Ltd. [2] Tata Group comprises 100 operating companies in 7 business sectors. The group operat",
   "source_page": "https://www.screener.in/company/TRENT/consolidated/",
-  "fetched_at": "2026-12-01T09:19:44+05:30",
+  "fetched_at": "2026-12-02T17:17:11+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -55,6 +55,10 @@
   "transcripts": [],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 1 Dec - Trent to hold one-to-one analyst/institutional investor",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6479c76e-5302-4211-a0ac-5c8dd38251ab.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 30 Nov - Trent to hold one-to-one analyst meeting with Phillip ",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bd9d674f-9ed9-4ae2-926b-2b1ea3f8d072.pdf"
     },
@@ -69,10 +73,6 @@
     {
       "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 20 Nov - Trent schedules analyst/investor meetings Nov 26–Dec 9",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=095a423a-3e97-4ac3-a292-08f80bdbf1f5.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 17 Nov - Intimation of schedule of Analyst / Institutional Inve",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=68f10113-f839-4891-994e-312e5df5ebf0.pdf"
     }
   ]
 }

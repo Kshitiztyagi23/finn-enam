@@ -3,7 +3,7 @@
   "company": "Larsen & Toubro Ltd",
   "about": "About Larsen & Toubro Ltd is a multinational conglomerate which is primarily engaged in providing engineering, procurement and construction (EPC) solutions in key sectors such as Infrastructure, Hydrocarbon, Power, Process Industries and Defence, Information Technology and Financial Services in domestic and international markets. [1] Key Points Business Segments [1] a) Infrastructure Projects (47% in FY26 vs 51% in FY25): [2] The segment undertak",
   "source_page": "https://www.screener.in/company/LT/consolidated/",
-  "fetched_at": "2026-12-01T09:19:39+05:30",
+  "fetched_at": "2026-12-02T17:17:06+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -76,6 +76,14 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order 2 Dec - L&T wins major EPC order from BIAL for Bengaluru airport Ter",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=df685dca-beea-4fa6-b4c8-8925c505b758.pdf"
+    },
+    {
+      "label": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order 1 Dec - L&T wins GRSE orders for two Next Generation Corvettes; Mega",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=689168b7-d6ee-4385-9af3-209ad5499c41.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order 25 Nov - L&T wins significant order for 300 MW/900 MWh BESS at Khavd",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a0055d51-931d-4156-bcda-4e278bc60805.pdf"
     },
@@ -86,14 +94,6 @@
     {
       "label": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order 23 Nov - L&T's LTN Compute secures large multi-year order to deploy ",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6961c994-01be-4b8d-85ac-5c857530ea43.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) 9 Nov - L&T wins Noida Metro order for 15.1 km viaduc",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8269aea9-54c0-4a24-a615-6dda0ab8f054.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 6 Nov - L&T to attend Goldman Sachs, CITIC CLSA and JM Financia",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9e23e65f-ffbd-4e61-be8c-a57227966831.pdf"
     }
   ]
 }
