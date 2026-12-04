@@ -3,7 +3,7 @@
   "company": "Hindustan Aeronautics Ltd",
   "about": "About Hindustan Aeronautics Ltd (HAL), a 71.64% Government-owned Maha-Ratna CPSE, designs, manufactures, upgrades and provides lifecycle MRO for aircraft, helicopters, aero -engines, avionics /accessories and aerostructures, principally for India’s armed forces. [1] Key Points Business Segments 1) Manufacturing The five-complex model covers: 1) Fixed-wing aircraft: LCA Tejas, Su-30MKI, Do/Hindustan-228, HTT-40 and legacy fleets 2) ⁠Helicopters: A",
   "source_page": "https://www.screener.in/company/HAL/consolidated/",
-  "fetched_at": "2026-12-02T17:17:15+05:30",
+  "fetched_at": "2026-12-05T02:58:53+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -76,6 +76,10 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Change in Management 4 Dec - HAL: GMs (Finance) Santosh Kumar Nayak and K T Venkatesh transferred ef",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=58285483-d2d9-42a4-8558-f7ed9c38ae8d.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Change in Directorate 30 Nov - HAL Director (Engineering & R&D) Ajay Kumar Shrivastava ceases on sup",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b5ed069c-f6e5-48c4-bc41-4e30d60a9f97.pdf"
     },
@@ -86,10 +90,6 @@
     {
       "label": "Audited Financial Results (Standalone And Consolidated) For The Quarter And Half Year Ended 30Th September, 2026 12 Nov",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93bc4901-a0dd-4c78-894f-74203cfdc6ab.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Credit Rating 11 Nov - ICRA withdrew HAL’s ratings on 11 Nov 2026 for ₹6,050 crore facilities.",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e59337e-225e-46d8-8c57-58c1516b4d2b.pdf"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "company": "Deepak Nitrite Ltd",
   "about": "About Incorporated in 1970, Deepak Nitrite Ltd manufactures Basic Intermediates, Fine & Speciality Chemicals, Performance Products, and Phenolics [1] Key Points Business Segments: [1] The company is one of the fastest growing chemical intermediates companies in India with a portfolio of 36+ products and 56+ applications, divided into 2 segments: a) Phenolics (68% in FY26 vs 70% in FY25): [2] [3] [4] The company produces Cumene, Phenol, Acetone, I",
   "source_page": "https://www.screener.in/company/DEEPAKNTR/consolidated/",
-  "fetched_at": "2026-12-02T17:17:19+05:30",
+  "fetched_at": "2026-12-05T02:58:57+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -74,5 +74,14 @@
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5cea937b-ae35-415f-bec1-eb4943130e05.pdf"
     }
   ],
-  "recent_filings": []
+  "recent_filings": [
+    {
+      "label": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations 2015 2 Dec - Analyst/investor meetings in Singapore on December 7-8, 2026; investo",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b4ca51fd-4f0b-438c-a5cd-f396939d0ed1.pdf"
+    },
+    {
+      "label": "Announcement under Regulation 30 (LODR)-Investor Presentation 2 Dec - Investor presentation: H1FY27 revenue ₹57 Bn, phenol utilization 172%,",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e922fe84-872b-4a4a-b337-574c6014e573.pdf"
+    }
+  ]
 }

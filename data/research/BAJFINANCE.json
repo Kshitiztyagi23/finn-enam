@@ -3,7 +3,7 @@
   "company": "Bajaj Finance Ltd",
   "about": "About Bajaj Finance is mainly engaged in the business of lending. BFL has a diversified lending portfolio across retail, SME and commercial customers with a significant presence in urban and rural India. It also accepts public and corporate deposits and offers variety of financial services products to its customers.(Source : 202003 Annual Report Page No:124) Key Points Business Overview: [1] The company is India's largest private-sector Non-Banki",
   "source_page": "https://www.screener.in/company/BAJFINANCE/consolidated/",
-  "fetched_at": "2026-12-02T17:17:07+05:30",
+  "fetched_at": "2026-12-05T02:58:46+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -66,16 +66,16 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS 3 Dec - Bajaj Finance allots 49,00,737 shares to BFL Employee Welfare Trust",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9c569857-6fd3-4fd6-af8e-7164b6e074eb.pdf"
+    },
+    {
+      "label": "Announcement under Regulation 30 (LODR)-Allotment 3 Dec - Bajaj Finance allots ₹1,156 crore NCDs (1,15,600) at 8.70% on private placement, m",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e764d5a-0ec6-45a6-8e79-079a1a2fd008.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Change in Management 30 Nov - Mathan Babu Kasilingam appointed Group Chief Resilience and Informatio",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=734b7a80-2ba6-4add-9259-fe9c315defd9.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 25 Nov - Bajaj Finance schedules institutional investor group m",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=382a5cb7-2a3d-42ad-bb0e-ba1f7fa27e96.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Allotment 25 Nov - Allots 1,42,700 NCDs of ₹1 lakh each, aggregating ₹1,440.75 crore at 8.70%, matur",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f8212d38-80c0-434c-993a-a5a7a13c84d4.pdf"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "company": "Eternal Ltd",
   "about": "About Incorporated in 2010, Eternal Limited (previously Zomato Limited) is one of the leading online Food Service platforms in terms of the value of food sold. Its offerings include food delivery, dining-out services, Loyalty programs, and others. As of December 31, 2020, Eternal has established a strong footprint across 23 countries with 131,233 active food delivery restaurants, 161,637 active delivery partners, and an average monthly food order",
   "source_page": "https://www.screener.in/company/ETERNAL/consolidated/",
-  "fetched_at": "2026-12-02T17:17:12+05:30",
+  "fetched_at": "2026-12-05T02:58:50+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -76,16 +76,12 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Updates on Acquisition 4 Dec - Eternal completes Dec 3 swap: Adonmo shares sold to Mygate; Mygate Se",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=00b9ce9f-c3e5-4e40-85ac-2da0e67f92a0.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 30 Nov - Eternal to hold one-on-one/group investor meetings on ",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6d68c58f-64c1-418f-9981-6bf94b0d83e8.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Monitoring Agency Report 21 Oct - ICRA report shows no deviation in Eternal’s QIP proceeds use for q",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0c09b689-969e-4ab5-88db-ab3fa4ea814a.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Restructuring 21 Oct - Board approved Q2 FY26 results, internal restructuring, and Adonmo-Mygate sha",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a0daf632-ab45-41ef-bbc5-bfc655056cbb.pdf"
     }
   ]
 }
