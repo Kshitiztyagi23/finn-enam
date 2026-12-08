@@ -3,7 +3,7 @@
   "company": "Bajaj Finance Ltd",
   "about": "About Bajaj Finance is mainly engaged in the business of lending. BFL has a diversified lending portfolio across retail, SME and commercial customers with a significant presence in urban and rural India. It also accepts public and corporate deposits and offers variety of financial services products to its customers.(Source : 202003 Annual Report Page No:124) Key Points Business Overview: [1] The company is India's largest private-sector Non-Banki",
   "source_page": "https://www.screener.in/company/BAJFINANCE/consolidated/",
-  "fetched_at": "2026-12-05T02:58:46+05:30",
+  "fetched_at": "2026-12-08T08:27:45+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -66,16 +66,20 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 7 Dec - Audio recording of investor/analyst group meet held 7 Dec ",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=086c2408-b938-4127-83d1-5910134af87b.pdf"
+    },
+    {
+      "label": "Announcement under Regulation 30 (LODR)-Investor Presentation 7 Dec - Bajaj Finance Investor Day 2026: FY27 AUM growth guided 26-28%, PAT gr",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS 3 Dec - Bajaj Finance allots 49,00,737 shares to BFL Employee Welfare Trust",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9c569857-6fd3-4fd6-af8e-7164b6e074eb.pdf"
     },
     {
       "label": "Announcement under Regulation 30 (LODR)-Allotment 3 Dec - Bajaj Finance allots ₹1,156 crore NCDs (1,15,600) at 8.70% on private placement, m",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e764d5a-0ec6-45a6-8e79-079a1a2fd008.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Change in Management 30 Nov - Mathan Babu Kasilingam appointed Group Chief Resilience and Informatio",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=734b7a80-2ba6-4add-9259-fe9c315defd9.pdf"
     }
   ]
 }
