@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:27:30+05:30",
+  "generated_at": "2026-12-09T05:34:06+05:30",
   "window_days": 7,
   "portfolio": [
     {
@@ -131,10 +131,10 @@
       "volume_ratio": 0.79
     },
     "TITAN": {
-      "as_of": "2026-12-04",
-      "close": 4575.0,
-      "move_pct": -0.81,
-      "volume_ratio": 0.61
+      "as_of": "2026-12-07",
+      "close": 4668.4,
+      "move_pct": 2.04,
+      "volume_ratio": 0.65
     },
     "TRENT": {
       "as_of": "2026-12-07",
@@ -149,10 +149,10 @@
       "volume_ratio": 0.54
     },
     "DIXON": {
-      "as_of": "2026-12-04",
-      "close": 12785.0,
-      "move_pct": -3.14,
-      "volume_ratio": 2.12
+      "as_of": "2026-12-07",
+      "close": 13477.0,
+      "move_pct": 5.41,
+      "volume_ratio": 2.13
     },
     "POLYCAB": {
       "as_of": "2026-12-07",
@@ -204,6 +204,20 @@
     }
   },
   "filings": [
+    {
+      "id": "106881348",
+      "symbol": "LT",
+      "company": "Larsen & Toubro Limited",
+      "published_at": "2026-12-08T13:29:28+05:30",
+      "category": "m&a",
+      "score": 5,
+      "headline": "General Updates",
+      "summary": "Larsen & Toubro Limited has informed the Exchange about Execution of Joint Venture Agreement between L&T Energy Green Tech Limited and Panipat Green Hydrogen Private Limited, its subsidiary, with Torrent Power Limited",
+      "source_url": "https://nsearchives.nseindia.in/corporate/AB_08122026132917_SE_JV_Torrent_08122026.pdf",
+      "source": "NSE filing",
+      "tier": "act",
+      "reason": "M&A"
+    },
     {
       "id": "106880793",
       "symbol": "HDFCBANK",
@@ -259,34 +273,6 @@
       "reason": "M&A · +2.03% price move · 0.54× volume"
     },
     {
-      "id": "106875535",
-      "symbol": "SUNPHARMA",
-      "company": "Sun Pharmaceutical Industries Limited",
-      "published_at": "2026-12-01T15:59:26+05:30",
-      "category": "management_change",
-      "score": 5,
-      "headline": "Resignation of Director/KMP/SMP",
-      "summary": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
-      "source_url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip",
-      "source": "NSE filing",
-      "tier": "act",
-      "reason": "Management Change"
-    },
-    {
-      "id": "106875511",
-      "symbol": "SUNPHARMA",
-      "company": "Sun Pharmaceutical Industries Limited",
-      "published_at": "2026-12-01T15:46:45+05:30",
-      "category": "management_change",
-      "score": 5,
-      "headline": "Change in Management",
-      "summary": "Resignation of Senior Management Personnel",
-      "source_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
-      "source": "NSE filing",
-      "tier": "act",
-      "reason": "Management Change"
-    },
-    {
       "id": "106880488",
       "symbol": "TITAN",
       "company": "Titan Company Limited",
@@ -301,6 +287,26 @@
       "reason": "Fund Raise"
     },
     {
+      "id": "106879087",
+      "symbol": "DIXON",
+      "company": "Dixon Technologies (India) Limited",
+      "published_at": "2026-12-04T18:09:47+05:30",
+      "category": "earnings_call",
+      "score": 4,
+      "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+      "source_url": "https://nsearchives.nseindia.in/corporate/DIXON_04122026180903_InvestorMeetOutcome04122026.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-07",
+        "close": 13477.0,
+        "move_pct": 5.41,
+        "volume_ratio": 2.13
+      },
+      "tier": "note",
+      "reason": "Earnings Call · +5.41% price move · 2.13× volume"
+    },
+    {
       "id": "106877810",
       "symbol": "TITAN",
       "company": "Titan Company Limited",
@@ -311,14 +317,36 @@
       "summary": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
       "source_url": "https://nsearchives.nseindia.in/corporate/TITAN_03122026165929_SECPRedemption03122026.pdf",
       "source": "NSE filing",
-      "price": {
-        "as_of": "2026-12-04",
-        "close": 4575.0,
-        "move_pct": -0.81,
-        "volume_ratio": 0.61
-      },
       "tier": "note",
-      "reason": "Fund Raise · -0.81% price move · 0.61× volume"
+      "reason": "Fund Raise"
+    },
+    {
+      "id": "106881828",
+      "symbol": "PERSISTENT",
+      "company": "Persistent Systems Limited",
+      "published_at": "2026-12-08T19:20:02+05:30",
+      "category": "earnings_call",
+      "score": 2,
+      "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "summary": "Persistent Systems Limited has informed the Exchange about Presentation",
+      "source_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_08122026191954_PSLOutcomeofInvestorAnalystSessionDecember82026sd.pdf",
+      "source": "NSE filing",
+      "tier": "note",
+      "reason": "Earnings Call"
+    },
+    {
+      "id": "106881061",
+      "symbol": "LT",
+      "company": "Larsen & Toubro Limited",
+      "published_at": "2026-12-08T09:41:35+05:30",
+      "category": "press_release",
+      "score": 2,
+      "headline": "Bagging/Receiving of orders/contracts",
+      "summary": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+      "source_url": "https://nsearchives.nseindia.in/corporate/AB_08122026094112_SE_PressRelease_08122026.pdf",
+      "source": "NSE filing",
+      "tier": "note",
+      "reason": "Press Release"
     },
     {
       "id": "106880759",
@@ -395,20 +423,6 @@
       },
       "tier": "note",
       "reason": "Earnings Call · +2.58% price move · 0.68× volume"
-    },
-    {
-      "id": "106879087",
-      "symbol": "DIXON",
-      "company": "Dixon Technologies (India) Limited",
-      "published_at": "2026-12-04T18:09:47+05:30",
-      "category": "earnings_call",
-      "score": 2,
-      "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
-      "source_url": "https://nsearchives.nseindia.in/corporate/DIXON_04122026180903_InvestorMeetOutcome04122026.pdf",
-      "source": "NSE filing",
-      "tier": "note",
-      "reason": "Earnings Call"
     },
     {
       "id": "106878808",
@@ -501,60 +515,32 @@
       "reason": "Press Release"
     },
     {
-      "id": "106875836",
-      "symbol": "DIXON",
-      "company": "Dixon Technologies (India) Limited",
-      "published_at": "2026-12-01T18:20:28+05:30",
-      "category": "earnings_call",
-      "score": 2,
-      "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "summary": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
-      "source_url": "https://nsearchives.nseindia.in/corporate/DIXON_01122026182017_InvestorMeetOutcome01122026.pdf",
+      "id": "106881773",
+      "symbol": "POLYCAB",
+      "company": "Polycab India Limited",
+      "published_at": "2026-12-08T18:34:45+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "General Updates",
+      "summary": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+      "source_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_08122026183429_Intimationtostockexchange.pdf",
       "source": "NSE filing",
-      "tier": "note",
-      "reason": "Earnings Call"
+      "tier": "routine",
+      "reason": "Other"
     },
     {
-      "id": "106875602",
-      "symbol": "TRENT",
-      "company": "Trent Limited",
-      "published_at": "2026-12-01T16:34:04+05:30",
-      "category": "earnings_call",
-      "score": 2,
-      "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "summary": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
-      "source_url": "https://nsearchives.nseindia.in/corporate/TRENT_01122026163238_InvestorAnalystMeeting1122026.pdf",
+      "id": "106881440",
+      "symbol": "INFY",
+      "company": "Infosys Limited",
+      "published_at": "2026-12-08T15:27:54+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "Updates",
+      "summary": "Infosys Limited has informed the Exchange regarding 'Infosys and TITAN Group Enter Strategic Collaboration to Drive AI-Led Digital Transformation'.",
+      "source_url": "https://nsearchives.nseindia.in/corporate/Infosys_08122026152740_PR_08122026.pdf",
       "source": "NSE filing",
-      "tier": "note",
-      "reason": "Earnings Call"
-    },
-    {
-      "id": "106875396",
-      "symbol": "PERSISTENT",
-      "company": "Persistent Systems Limited",
-      "published_at": "2026-12-01T13:35:40+05:30",
-      "category": "press_release",
-      "score": 2,
-      "headline": "Press Release",
-      "summary": "Persistent Systems Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate…",
-      "source_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_01122026133530_PSLPressReleaseDecember12026signed.pdf",
-      "source": "NSE filing",
-      "tier": "note",
-      "reason": "Press Release"
-    },
-    {
-      "id": "106875135",
-      "symbol": "LT",
-      "company": "Larsen & Toubro Limited",
-      "published_at": "2026-12-01T10:41:09+05:30",
-      "category": "press_release",
-      "score": 2,
-      "headline": "Bagging/Receiving of orders/contracts",
-      "summary": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
-      "source_url": "https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf",
-      "source": "NSE filing",
-      "tier": "note",
-      "reason": "Press Release"
+      "tier": "routine",
+      "reason": "Other"
     },
     {
       "id": "106880392",
@@ -755,60 +741,18 @@
       "reason": "Other"
     },
     {
-      "id": "106876000",
-      "symbol": "INFY",
-      "company": "Infosys Limited",
-      "published_at": "2026-12-01T20:36:01+05:30",
-      "category": "other",
-      "score": 1,
-      "headline": "Updates",
-      "summary": "Infosys Limited has informed the Exchange regarding 'Investor Conference'.",
-      "source_url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026203548_SE_filing_Investor_conference_01122026.pdf",
+      "id": "106881417",
+      "symbol": "DIXON",
+      "company": "Dixon Technologies (India) Limited",
+      "published_at": "2026-12-08T15:01:45+05:30",
+      "category": "routine",
+      "score": 0,
+      "headline": "Copy of Newspaper Publication",
+      "summary": "Dixon Technologies (India) Limited has informed the Exchange about Copy of Newspaper Publication regarding the completion of dispatch of Postal Ballot Notice and intimation of remote e-voting facility.",
+      "source_url": "https://nsearchives.nseindia.in/corporate/DIXON_08122026145809_PostalBallotNewspaperAdvertisement08122026.pdf",
       "source": "NSE filing",
       "tier": "routine",
-      "reason": "Other"
-    },
-    {
-      "id": "106875589",
-      "symbol": "ETERNAL",
-      "company": "ETERNAL LIMITED",
-      "published_at": "2026-12-01T16:26:17+05:30",
-      "category": "other",
-      "score": 1,
-      "headline": "General Updates",
-      "summary": "Eternal Limited has filed with exchange ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited.",
-      "source_url": "https://nsearchives.nseindia.in/corporate/ZOMATO_01122026162153_ESGRatingdisclosureNSEsigned.pdf",
-      "source": "NSE filing",
-      "tier": "routine",
-      "reason": "Other"
-    },
-    {
-      "id": "106875584",
-      "symbol": "RELIANCE",
-      "company": "Reliance Industries Limited",
-      "published_at": "2026-12-01T16:23:50+05:30",
-      "category": "other",
-      "score": 1,
-      "headline": "Action(s) taken or orders passed",
-      "summary": "Reliance Industries Limited has informed the Exchange about Action(s) taken or orders passed",
-      "source_url": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf",
-      "source": "NSE filing",
-      "tier": "routine",
-      "reason": "Other"
-    },
-    {
-      "id": "106875389",
-      "symbol": "HAL",
-      "company": "Hindustan Aeronautics Limited",
-      "published_at": "2026-12-01T13:29:41+05:30",
-      "category": "other",
-      "score": 1,
-      "headline": "General Updates",
-      "summary": "Hindustan Aeronautics Limited has informed the Exchange about General Updates",
-      "source_url": "https://nsearchives.nseindia.in/corporate/HAL_01122026132928_ChangeInMngt_01122026.pdf",
-      "source": "NSE filing",
-      "tier": "routine",
-      "reason": "Other"
+      "reason": "Routine"
     },
     {
       "id": "106880758",
@@ -876,34 +820,6 @@
       "headline": "Copy of Newspaper Publication",
       "summary": "Polycab India Limited has informed the Exchange about Copy of Newspaper Publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account",
       "source_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_02122026150726_IntimationtoStockexchange.pdf",
-      "source": "NSE filing",
-      "tier": "routine",
-      "reason": "Routine"
-    },
-    {
-      "id": "106875365",
-      "symbol": "SUZLON",
-      "company": "Suzlon Energy Limited",
-      "published_at": "2026-12-01T13:11:15+05:30",
-      "category": "routine",
-      "score": 0,
-      "headline": "ESOP/ESOS/ESPS",
-      "summary": "Suzlon Energy Limited has informed the Exchange regarding Allotment of 533849 Shares.",
-      "source_url": "https://nsearchives.nseindia.in/corporate/SUZLON1_01122026131022_Suzlon01122026.pdf",
-      "source": "NSE filing",
-      "tier": "routine",
-      "reason": "Routine"
-    },
-    {
-      "id": "106874928",
-      "symbol": "INFY",
-      "company": "Infosys Limited",
-      "published_at": "2026-12-01T07:59:52+05:30",
-      "category": "routine",
-      "score": 0,
-      "headline": "ESOP/ESOS/ESPS",
-      "summary": "Infosys Limited has informed the Exchange regarding Allotment of 283474 Shares.",
-      "source_url": "https://nsearchives.nseindia.in/corporate/Infosys_01122026075915_ESOP_Allotment_Batch102.pdf",
       "source": "NSE filing",
       "tier": "routine",
       "reason": "Routine"
