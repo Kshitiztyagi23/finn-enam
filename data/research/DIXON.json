@@ -3,7 +3,7 @@
   "company": "Dixon Technologies (India) Ltd",
   "about": "About Dixon Technologies (India) Limited, incorporated in 1993 , is a Electronic Manufacturing Services (EMS) company with operations in the electronic products vertical such as consumer electronics, lighting, home appliance, closed-circuit television cameras (CCTVs), and mobile phones. It also undertakes reverse logistics operations. Besides, it manufactures security surveillance equipment, wearables & audibles, AC-PCBs. Recently, it has entered",
   "source_page": "https://www.screener.in/company/DIXON/consolidated/",
-  "fetched_at": "2026-12-09T05:34:28+05:30",
+  "fetched_at": "2026-12-10T09:37:35+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -76,6 +76,10 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 9 Dec - Dixon met C-Worldwide Asset Management on 8 Dec 2026; no u",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ff815bc0-0a20-498c-9c50-1388824b94f1.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Newspaper Publication 8 Dec - Announcement under Regulation 30 of SEBI LODR- Newspaper Publication r",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ceba5b64-c264-4276-940f-10495ddb18d0.pdf"
     },
@@ -86,10 +90,6 @@
     {
       "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 4 Dec - Dixon held one-on-one institutional investor meeting with ",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=524759f2-4a15-4e74-a4b7-b9636b4124bb.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 1 Dec - Dixon held one-on-one investor meetings with Northcape Cap",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ed79e08c-ba4d-45d9-bbfe-17f2fc250b0c.pdf"
     }
   ]
 }
