@@ -3,7 +3,7 @@
   "company": "Reliance Industries Ltd",
   "about": "About Reliance was founded by Dhirubhai Ambani and is now promoted and managed by his elder son, Mukesh Dhirubhai Ambani. Ambani's family has about 50% shareholding in the conglomerate. Key Points Architecture Reliance Industries Limited holds key business stakes, including 66.43% in Jio Platforms (RJIL). Additionally, it maintains an 83.56% ownership each in Reliance Retail Ventures and Reliance Consumer Products, alongside a 59.59% holding in J",
   "source_page": "https://www.screener.in/company/RELIANCE/consolidated/",
-  "fetched_at": "2026-12-11T12:05:05+05:30",
+  "fetched_at": "2026-12-12T12:01:52+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -74,5 +74,10 @@
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f2454c0f-aad9-4d23-add0-dfe3d49aa8d6.pdf"
     }
   ],
-  "recent_filings": []
+  "recent_filings": [
+    {
+      "label": "Announcement under Regulation 30 (LODR)-Press Release / Media Release 11 Dec - RIL settles KG-D6 gas migration dispute with Govt, paying ₹16",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf"
+    }
+  ]
 }
