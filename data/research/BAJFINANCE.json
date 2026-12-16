@@ -3,7 +3,7 @@
   "company": "Bajaj Finance Ltd",
   "about": "About Bajaj Finance is mainly engaged in the business of lending. BFL has a diversified lending portfolio across retail, SME and commercial customers with a significant presence in urban and rural India. It also accepts public and corporate deposits and offers variety of financial services products to its customers.(Source : 202003 Annual Report Page No:124) Key Points Business Overview: [1] The company is India's largest private-sector Non-Banki",
   "source_page": "https://www.screener.in/company/BAJFINANCE/consolidated/",
-  "fetched_at": "2026-12-16T12:02:43+05:30",
+  "fetched_at": "2026-12-17T03:12:04+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -65,6 +65,10 @@
     }
   ],
   "recent_filings": [
+    {
+      "label": "Announcement under Regulation 30 (LODR)-Allotment 16 Dec - Bajaj Finance allotted 1,81,500 secured NCDs at ₹1 lakh each, aggregating ₹1,823.",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bbf25abb-f313-43aa-bafe-d7cb20db3319.pdf"
+    },
     {
       "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 7 Dec - Audio recording of investor/analyst group meet held 7 Dec ",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=086c2408-b938-4127-83d1-5910134af87b.pdf"
