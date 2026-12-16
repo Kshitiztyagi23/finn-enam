@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:01:38+05:30",
+  "generated_at": "2026-12-16T12:02:26+05:30",
   "window_days": 7,
   "portfolio": [
     {
@@ -95,128 +95,264 @@
   ],
   "prices": {
     "RELIANCE": {
-      "as_of": "2026-12-10",
-      "close": 1278.8,
-      "move_pct": -3.48,
-      "volume_ratio": 1.23
+      "as_of": "2026-12-16",
+      "close": 1253.4,
+      "move_pct": -1.38,
+      "volume_ratio": 0.3
     },
     "HDFCBANK": {
-      "as_of": "2026-12-10",
-      "close": 854.0,
-      "move_pct": -1.44,
-      "volume_ratio": 0.64
+      "as_of": "2026-12-16",
+      "close": 873.15,
+      "move_pct": -0.12,
+      "volume_ratio": 0.18
     },
     "INFY": {
-      "as_of": "2026-12-10",
-      "close": 1228.0,
-      "move_pct": -1.98,
-      "volume_ratio": 0.74
+      "as_of": "2026-12-16",
+      "close": 1125.0,
+      "move_pct": -3.36,
+      "volume_ratio": 0.43
     },
     "LT": {
-      "as_of": "2026-12-10",
-      "close": 4113.0,
-      "move_pct": -0.59,
-      "volume_ratio": 0.58
+      "as_of": "2026-12-16",
+      "close": 4351.9,
+      "move_pct": 2.13,
+      "volume_ratio": 1.36
     },
     "BAJFINANCE": {
-      "as_of": "2026-12-10",
-      "close": 1073.4,
-      "move_pct": -1.6,
-      "volume_ratio": 0.36
+      "as_of": "2026-12-16",
+      "close": 1085.5,
+      "move_pct": -1.63,
+      "volume_ratio": 0.27
     },
     "SUNPHARMA": {
-      "as_of": "2026-12-10",
-      "close": 1918.0,
-      "move_pct": -0.99,
-      "volume_ratio": 0.93
+      "as_of": "2026-12-16",
+      "close": 2061.7,
+      "move_pct": 0.94,
+      "volume_ratio": 1.11
     },
     "TITAN": {
-      "as_of": "2026-12-10",
-      "close": 4813.7,
-      "move_pct": 1.01,
-      "volume_ratio": 0.9
+      "as_of": "2026-12-16",
+      "close": 4755.1,
+      "move_pct": -0.61,
+      "volume_ratio": 0.17
     },
     "TRENT": {
-      "as_of": "2026-12-10",
-      "close": 3245.7,
-      "move_pct": -1.5,
-      "volume_ratio": 0.82
+      "as_of": "2026-12-16",
+      "close": 3127.8,
+      "move_pct": -2.38,
+      "volume_ratio": 0.72
     },
     "ETERNAL": {
-      "as_of": "2026-12-10",
-      "close": 406.65,
-      "move_pct": 1.07,
-      "volume_ratio": 1.47
+      "as_of": "2026-12-16",
+      "close": 411.25,
+      "move_pct": 0.65,
+      "volume_ratio": 0.41
     },
     "DIXON": {
-      "as_of": "2026-12-10",
-      "close": 12550.0,
-      "move_pct": -2.68,
-      "volume_ratio": 1.2
+      "as_of": "2026-12-16",
+      "close": 12571.0,
+      "move_pct": -0.27,
+      "volume_ratio": 0.23
     },
     "POLYCAB": {
-      "as_of": "2026-12-10",
-      "close": 7450.0,
-      "move_pct": -1.19,
-      "volume_ratio": 0.8
+      "as_of": "2026-12-16",
+      "close": 7476.5,
+      "move_pct": 0.25,
+      "volume_ratio": 0.22
     },
     "HAL": {
-      "as_of": "2026-12-10",
-      "close": 5475.0,
-      "move_pct": 0.68,
-      "volume_ratio": 1.66
+      "as_of": "2026-12-16",
+      "close": 5512.0,
+      "move_pct": 0.05,
+      "volume_ratio": 0.26
     },
     "KPITTECH": {
-      "as_of": "2026-12-10",
-      "close": 576.3,
-      "move_pct": -1.99,
-      "volume_ratio": 1.37
+      "as_of": "2026-12-16",
+      "close": 540.15,
+      "move_pct": -2.05,
+      "volume_ratio": 0.54
     },
     "PERSISTENT": {
-      "as_of": "2026-12-10",
-      "close": 6292.5,
+      "as_of": "2026-12-16",
+      "close": 6274.5,
       "move_pct": -2.06,
-      "volume_ratio": 0.53
+      "volume_ratio": 0.3
     },
     "CDSL": {
-      "as_of": "2026-12-10",
-      "close": 1433.9,
-      "move_pct": 0.06,
-      "volume_ratio": 0.81
+      "as_of": "2026-12-16",
+      "close": 1402.9,
+      "move_pct": -1.06,
+      "volume_ratio": 0.22
     },
     "DEEPAKNTR": {
-      "as_of": "2026-12-10",
-      "close": 1588.0,
-      "move_pct": -2.91,
-      "volume_ratio": 0.75
+      "as_of": "2026-12-16",
+      "close": 1604.6,
+      "move_pct": 0.04,
+      "volume_ratio": 0.26
     },
     "IRCTC": {
-      "as_of": "2026-12-10",
-      "close": 439.35,
-      "move_pct": -0.76,
-      "volume_ratio": 0.7
+      "as_of": "2026-12-16",
+      "close": 438.95,
+      "move_pct": -0.7,
+      "volume_ratio": 0.32
     },
     "SUZLON": {
-      "as_of": "2026-12-10",
-      "close": 34.39,
-      "move_pct": -0.38,
-      "volume_ratio": 0.77
+      "as_of": "2026-12-16",
+      "close": 34.16,
+      "move_pct": 0.77,
+      "volume_ratio": 0.54
     }
   },
   "filings": [
     {
-      "id": "106880793",
+      "id": "106886667",
       "symbol": "HDFCBANK",
       "company": "HDFC Bank Limited",
-      "published_at": "2026-12-07T23:22:07+05:30",
+      "published_at": "2026-12-14T20:06:30+05:30",
       "category": "management_change",
       "score": 5,
       "headline": "Change in Management",
       "summary": "HDFC Bank Limited has informed the Exchange about change in Management",
-      "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_07122026232143_SE_Intimation-_Rakesh_Singh.pdf",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026200527_SE_Intimation-_N_Srinivasan.pdf",
       "source": "NSE filing",
       "tier": "act",
       "reason": "Management Change"
+    },
+    {
+      "id": "106885243",
+      "symbol": "SUNPHARMA",
+      "company": "Sun Pharmaceutical Industries Limited",
+      "published_at": "2026-12-11T19:17:48+05:30",
+      "category": "m&a",
+      "score": 5,
+      "headline": "General Updates",
+      "summary": "Completion of Acquisition of Organon & Co.",
+      "source_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026191730_Sun_Organon_Completion_SE_Intimation.pdf",
+      "source": "NSE filing",
+      "tier": "act",
+      "reason": "M&A"
+    },
+    {
+      "id": "106884302",
+      "symbol": "TITAN",
+      "company": "Titan Company Limited",
+      "published_at": "2026-12-11T00:00:07+05:30",
+      "category": "fund_raise",
+      "score": 4,
+      "headline": "General Updates",
+      "summary": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper",
+      "source_url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf",
+      "source": "NSE filing",
+      "tier": "note",
+      "reason": "Fund Raise"
+    },
+    {
+      "id": "106887678",
+      "symbol": "SUNPHARMA",
+      "company": "Sun Pharmaceutical Industries Limited",
+      "published_at": "2026-12-15T17:56:37+05:30",
+      "category": "credit_rating",
+      "score": 3,
+      "headline": "Credit Rating",
+      "summary": "Sun Pharmaceutical Industries Limited has informed the Exchange about Credit Rating",
+      "source_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 2061.7,
+        "move_pct": 0.94,
+        "volume_ratio": 1.11
+      },
+      "tier": "note",
+      "reason": "Credit Rating · +0.94% price move · 1.11× volume"
+    },
+    {
+      "id": "106886184",
+      "symbol": "LT",
+      "company": "Larsen & Toubro Limited",
+      "published_at": "2026-12-14T13:29:42+05:30",
+      "category": "credit_rating",
+      "score": 3,
+      "headline": "Credit Rating- New",
+      "summary": "Larsen & Toubro Limited has informed the Exchange about Credit Rating- New",
+      "source_url": "https://nsearchives.nseindia.in/corporate/AB_14122026132556_ESGRatingIntimtion14122026.pdf",
+      "source": "NSE filing",
+      "tier": "note",
+      "reason": "Credit Rating"
+    },
+    {
+      "id": "106887492",
+      "symbol": "DIXON",
+      "company": "Dixon Technologies (India) Limited",
+      "published_at": "2026-12-15T16:16:00+05:30",
+      "category": "earnings_call",
+      "score": 2,
+      "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+      "source_url": "https://nsearchives.nseindia.in/corporate/DIXON_15122026161447_InvestorMeetOutcome15122026.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 12571.0,
+        "move_pct": -0.27,
+        "volume_ratio": 0.23
+      },
+      "tier": "note",
+      "reason": "Earnings Call · -0.27% price move · 0.23× volume"
+    },
+    {
+      "id": "106887397",
+      "symbol": "INFY",
+      "company": "Infosys Limited",
+      "published_at": "2026-12-15T15:00:28+05:30",
+      "category": "other",
+      "score": 2,
+      "headline": "Updates",
+      "summary": "Infosys Limited has informed the Exchange regarding 'Infosys Recognized as a Leader in Infrastructure Outsourcing Services by Independent Research Firm'.",
+      "source_url": "https://nsearchives.nseindia.in/corporate/Infosys_15122026150007_PR_15122026.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 1125.0,
+        "move_pct": -3.36,
+        "volume_ratio": 0.43
+      },
+      "tier": "note",
+      "reason": "Other · -3.36% price move · 0.43× volume"
+    },
+    {
+      "id": "106887266",
+      "symbol": "TITAN",
+      "company": "Titan Company Limited",
+      "published_at": "2026-12-15T12:37:49+05:30",
+      "category": "earnings_call",
+      "score": 2,
+      "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
+      "summary": "Titan Company Limited has informed the Exchange about Schedule of meet",
+      "source_url": "https://nsearchives.nseindia.in/corporate/TITAN_15122026123716_SEintimation_15_Dec_26.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 4755.1,
+        "move_pct": -0.61,
+        "volume_ratio": 0.17
+      },
+      "tier": "note",
+      "reason": "Earnings Call · -0.61% price move · 0.17× volume"
+    },
+    {
+      "id": "106884613",
+      "symbol": "RELIANCE",
+      "company": "Reliance Industries Limited",
+      "published_at": "2026-12-11T12:09:25+05:30",
+      "category": "press_release",
+      "score": 2,
+      "headline": "Press Release",
+      "summary": "Reliance Industries Limited has informed the Exchange regarding a press release dated December 11, 2026, titled Gas Migration Dispute Settlement Agreement with RIL restores Govt. with principal and interest at current…",
+      "source_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026120916_SE_11122026MR_signed.pdf",
+      "source": "NSE filing",
+      "tier": "note",
+      "reason": "Press Release"
     },
     {
       "id": "106882599",
@@ -229,28 +365,192 @@
       "summary": "Hindustan Aeronautics Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
       "source_url": "https://nsearchives.nseindia.in/corporate/HAL_09122026153234_Dornier_contract.pdf",
       "source": "NSE filing",
-      "price": {
-        "as_of": "2026-12-10",
-        "close": 5475.0,
-        "move_pct": 0.68,
-        "volume_ratio": 1.66
-      },
       "tier": "note",
-      "reason": "Press Release · +0.68% price move · 1.66× volume"
+      "reason": "Press Release"
     },
     {
-      "id": "106881828",
-      "symbol": "PERSISTENT",
-      "company": "Persistent Systems Limited",
-      "published_at": "2026-12-08T19:20:02+05:30",
+      "id": "106882384",
+      "symbol": "DIXON",
+      "company": "Dixon Technologies (India) Limited",
+      "published_at": "2026-12-09T11:36:26+05:30",
       "category": "earnings_call",
       "score": 2,
       "headline": "Analysts/Institutional Investor Meet/Con. Call Updates",
-      "summary": "Persistent Systems Limited has informed the Exchange about Presentation",
-      "source_url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_08122026191954_PSLOutcomeofInvestorAnalystSessionDecember82026sd.pdf",
+      "summary": "Dixon Technologies (India) Limited has informed the Exchange about Analyst/Institutional Investor Meet Outcome",
+      "source_url": "https://nsearchives.nseindia.in/corporate/DIXON_09122026113454_InvestorMeetOutcome09122026.pdf",
       "source": "NSE filing",
       "tier": "note",
       "reason": "Earnings Call"
+    },
+    {
+      "id": "106887901",
+      "symbol": "LT",
+      "company": "Larsen & Toubro Limited",
+      "published_at": "2026-12-15T21:46:10+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "General Updates",
+      "summary": "Larsen & Toubro Limited has informed the Exchange about Completion of disposal of stake held by the Company in L&T Metro Rail (Hyderabad)Limited.",
+      "source_url": "https://nsearchives.nseindia.in/corporate/PAM_15122026214510_SEIntimationLTMetroDivestment151226.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 4351.9,
+        "move_pct": 2.13,
+        "volume_ratio": 1.36
+      },
+      "tier": "routine",
+      "reason": "Other · +2.13% price move · 1.36× volume"
+    },
+    {
+      "id": "106887824",
+      "symbol": "POLYCAB",
+      "company": "Polycab India Limited",
+      "published_at": "2026-12-15T19:40:34+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "General Updates",
+      "summary": "Polycab India Limited has informed the Exchange about Analyst(s)/Investor(s) meet.",
+      "source_url": "https://nsearchives.nseindia.in/corporate/POLYCAB_15122026194026_Intimationtostockexchange.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 7476.5,
+        "move_pct": 0.25,
+        "volume_ratio": 0.22
+      },
+      "tier": "routine",
+      "reason": "Other · +0.25% price move · 0.22× volume"
+    },
+    {
+      "id": "106887661",
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank Limited",
+      "published_at": "2026-12-15T17:46:36+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "Change in Director(s)",
+      "summary": "HDFC Bank Limited has informed the Exchange regarding Change in Director(s) of the company.",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_15122026174617_SE_Intimation_-_ID_appointment.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 873.15,
+        "move_pct": -0.12,
+        "volume_ratio": 0.18
+      },
+      "tier": "routine",
+      "reason": "Other · -0.12% price move · 0.18× volume"
+    },
+    {
+      "id": "106887301",
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "published_at": "2026-12-15T13:10:45+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "General Updates",
+      "summary": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about disclosure of ESG rating by SES ESG Research Private Limited.",
+      "source_url": "https://nsearchives.nseindia.in/corporate/IRCTC_15122026131037_SESESGResearchPrivateLimited15122026.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 438.95,
+        "move_pct": -0.7,
+        "volume_ratio": 0.32
+      },
+      "tier": "routine",
+      "reason": "Other · -0.7% price move · 0.32× volume"
+    },
+    {
+      "id": "106887160",
+      "symbol": "CDSL",
+      "company": "Central Depository Services (India) Limited",
+      "published_at": "2026-12-15T11:40:10+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "Updates",
+      "summary": "CDSL has informed the Exchange regarding 'Clarification regarding news article published in BW Businessworld '.",
+      "source_url": "https://nsearchives.nseindia.in/corporate/CDSL_15122026113950_NV.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 1402.9,
+        "move_pct": -1.06,
+        "volume_ratio": 0.22
+      },
+      "tier": "routine",
+      "reason": "Other · -1.06% price move · 0.22× volume"
+    },
+    {
+      "id": "106886671",
+      "symbol": "TITAN",
+      "company": "Titan Company Limited",
+      "published_at": "2026-12-14T20:08:59+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "Allotment of Securities",
+      "summary": "Titan Company Limited has informed the Exchange regarding allotment of Non-Convertible Debentures on Private Placement basis",
+      "source_url": "https://nsearchives.nseindia.in/corporate/Titan002_14122026200842_SEallotint.pdf",
+      "source": "NSE filing",
+      "tier": "routine",
+      "reason": "Other"
+    },
+    {
+      "id": "106886669",
+      "symbol": "LT",
+      "company": "Larsen & Toubro Limited",
+      "published_at": "2026-12-14T20:08:16+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "Arrangements for strategic, technical, manufacturing, or marketing tie up",
+      "summary": "Larsen & Toubro Limited has informed the Exchange about Execution of Shareholders Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and…",
+      "source_url": "https://nsearchives.nseindia.in/corporate/AB_14122026200800_SEIntimation_Saleofdisposal_LTNCPL.pdf",
+      "source": "NSE filing",
+      "tier": "routine",
+      "reason": "Other"
+    },
+    {
+      "id": "106885324",
+      "symbol": "SUNPHARMA",
+      "company": "Sun Pharmaceutical Industries Limited",
+      "published_at": "2026-12-11T20:46:04+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "General Updates",
+      "summary": "Update about Subsidiary Company",
+      "source_url": "https://nsearchives.nseindia.in/corporate/SUNSEC_11122026204547_SE_Intimation_update_on_subsidiary_company.pdf",
+      "source": "NSE filing",
+      "tier": "routine",
+      "reason": "Other"
+    },
+    {
+      "id": "106885140",
+      "symbol": "TITAN",
+      "company": "Titan Company Limited",
+      "published_at": "2026-12-11T18:19:13+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "General Updates",
+      "summary": "Titan Company Limited has informed the Exchange about Disclosure under Regulation 30 of SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015 - Issue of Listed, Unsecured, Rated, Redeemable Non-Convertible…",
+      "source_url": "https://nsearchives.nseindia.in/corporate/TITAN_11122026181852_SE_intimation__NCD_11Dec2026.pdf",
+      "source": "NSE filing",
+      "tier": "routine",
+      "reason": "Other"
+    },
+    {
+      "id": "106884602",
+      "symbol": "RELIANCE",
+      "company": "Reliance Industries Limited",
+      "published_at": "2026-12-11T11:57:20+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "General Updates",
+      "summary": "Update to disclosure dated March 4, 2025 on the KG D6 Gas Migration Claims against RelianceIndustries Limited (RIL) by Government of India (GoI)",
+      "source_url": "https://nsearchives.nseindia.in/corporate/kavinavora_11122026115709_SE_11122026Reg30_signed.pdf",
+      "source": "NSE filing",
+      "tier": "routine",
+      "reason": "Other"
     },
     {
       "id": "106884053",
@@ -267,6 +567,88 @@
       "reason": "Other"
     },
     {
+      "id": "106882890",
+      "symbol": "LT",
+      "company": "Larsen & Toubro Limited",
+      "published_at": "2026-12-09T18:45:05+05:30",
+      "category": "other",
+      "score": 1,
+      "headline": "Scheme of Arrangement",
+      "summary": "Larsen & Toubro Limited has informed the Exchange about Updates with regard to Scheme of Amalgamation amongst the Company and L&T Power Development Limited, a wholly owned subsidiary of the Company",
+      "source_url": "https://nsearchives.nseindia.in/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf",
+      "source": "NSE filing",
+      "tier": "routine",
+      "reason": "Other"
+    },
+    {
+      "id": "106887314",
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Corporation Limited",
+      "published_at": "2026-12-15T13:19:31+05:30",
+      "category": "routine",
+      "score": 0,
+      "headline": "Copy of Newspaper Publication",
+      "summary": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about Newspaper Publication for Transfer of Unpaid Dividend/Equity Shares of the Company to the Investor Education and Protection Fund (IEPF).",
+      "source_url": "https://nsearchives.nseindia.in/corporate/IRCTC_15122026131922_STXDisclosureReg30newspaper15122026.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 438.95,
+        "move_pct": -0.7,
+        "volume_ratio": 0.32
+      },
+      "tier": "routine",
+      "reason": "Routine · -0.7% price move · 0.32× volume"
+    },
+    {
+      "id": "106887090",
+      "symbol": "TRENT",
+      "company": "Trent Limited",
+      "published_at": "2026-12-15T10:42:51+05:30",
+      "category": "routine",
+      "score": 0,
+      "headline": "Copy of Newspaper Publication",
+      "summary": "Trent Limited has informed the Exchange about Notice of Special Window for re-lodgement of transfer requests of physical shares",
+      "source_url": "https://nsearchives.nseindia.in/corporate/TRENT_15122026104035_Reg30Noticeofrelodgementoftransferrequestsofphysicalshares.pdf",
+      "source": "NSE filing",
+      "price": {
+        "as_of": "2026-12-16",
+        "close": 3127.8,
+        "move_pct": -2.38,
+        "volume_ratio": 0.72
+      },
+      "tier": "routine",
+      "reason": "Routine · -2.38% price move · 0.72× volume"
+    },
+    {
+      "id": "106886652",
+      "symbol": "HDFCBANK",
+      "company": "HDFC Bank Limited",
+      "published_at": "2026-12-14T19:52:08+05:30",
+      "category": "routine",
+      "score": 0,
+      "headline": "General Updates",
+      "summary": "HDFC Bank Limited has informed the Exchange about Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_14122026194937_SE_Intimation-ESOP_grant.pdf",
+      "source": "NSE filing",
+      "tier": "routine",
+      "reason": "Routine"
+    },
+    {
+      "id": "106885314",
+      "symbol": "INFY",
+      "company": "Infosys Limited",
+      "published_at": "2026-12-11T20:28:37+05:30",
+      "category": "routine",
+      "score": 0,
+      "headline": "Copy of Newspaper Publication",
+      "summary": "Infosys Limited has informed the Exchange about Copy of Newspaper Publication",
+      "source_url": "https://nsearchives.nseindia.in/corporate/Infosys_11122026202823_SE_Intimation_adv_in_newspaper__002_.pdf",
+      "source": "NSE filing",
+      "tier": "routine",
+      "reason": "Routine"
+    },
+    {
       "id": "106883531",
       "symbol": "HDFCBANK",
       "company": "HDFC Bank Limited",
@@ -277,14 +659,8 @@
       "summary": "HDFC Bank Limited has informed the Exchange about Copy of Newspaper Publication",
       "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_10122026120952_SE_Intimation-_PB_advertisement.pdf",
       "source": "NSE filing",
-      "price": {
-        "as_of": "2026-12-10",
-        "close": 854.0,
-        "move_pct": -1.44,
-        "volume_ratio": 0.64
-      },
       "tier": "routine",
-      "reason": "Routine · -1.44% price move · 0.64× volume"
+      "reason": "Routine"
     },
     {
       "id": "106882631",
@@ -297,31 +673,10 @@
       "summary": "HDFC Bank Limited has informed the Exchange regarding Notice of Postal Ballot",
       "source_url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_09122026160728_SE_Intimation-_Postal_Ballot_Notice-_Dec_2026.pdf",
       "source": "NSE filing",
-      "price": {
-        "as_of": "2026-12-10",
-        "close": 854.0,
-        "move_pct": -1.44,
-        "volume_ratio": 0.64
-      },
       "tier": "routine",
-      "reason": "Routine · -1.44% price move · 0.64× volume"
+      "reason": "Routine"
     }
   ],
-  "errors": {
-    "RELIANCE": "Expecting value: line 2 column 1 (char 1)",
-    "INFY": "Expecting value: line 2 column 1 (char 1)",
-    "LT": "Expecting value: line 2 column 1 (char 1)",
-    "BAJFINANCE": "Expecting value: line 2 column 1 (char 1)",
-    "SUNPHARMA": "Expecting value: line 2 column 1 (char 1)",
-    "TITAN": "Expecting value: line 2 column 1 (char 1)",
-    "TRENT": "Expecting value: line 2 column 1 (char 1)",
-    "DIXON": "Expecting value: line 2 column 1 (char 1)",
-    "POLYCAB": "Expecting value: line 2 column 1 (char 1)",
-    "KPITTECH": "Expecting value: line 2 column 1 (char 1)",
-    "CDSL": "Expecting value: line 2 column 1 (char 1)",
-    "DEEPAKNTR": "Expecting value: line 2 column 1 (char 1)",
-    "IRCTC": "Expecting value: line 2 column 1 (char 1)",
-    "SUZLON": "Expecting value: line 2 column 1 (char 1)"
-  },
+  "errors": {},
   "method": "NSE filings classified with explicit keyword rules; end-of-day Yahoo Finance prices when available."
 }
