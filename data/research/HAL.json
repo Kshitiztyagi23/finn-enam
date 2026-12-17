@@ -3,7 +3,7 @@
   "company": "Hindustan Aeronautics Ltd",
   "about": "About Hindustan Aeronautics Ltd (HAL), a 71.64% Government-owned Maha-Ratna CPSE, designs, manufactures, upgrades and provides lifecycle MRO for aircraft, helicopters, aero -engines, avionics /accessories and aerostructures, principally for India’s armed forces. [1] Key Points Business Segments 1) Manufacturing The five-complex model covers: 1) Fixed-wing aircraft: LCA Tejas, Su-30MKI, Do/Hindustan-228, HTT-40 and legacy fleets 2) ⁠Helicopters: A",
   "source_page": "https://www.screener.in/company/HAL/consolidated/",
-  "fetched_at": "2026-12-17T03:12:12+05:30",
+  "fetched_at": "2026-12-17T23:54:56+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -76,6 +76,10 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 17 Dec - HAL management to meet institutional investors in Phil",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97635908-0689-4047-97e9-4a1332d0b943.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) 9 Dec - MoD signs ₹650 crore contract with HAL for EO",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3643dd5a-443f-411f-b70b-f6b52f2cc72d.pdf"
     },
@@ -86,10 +90,6 @@
     {
       "label": "Announcement under Regulation 30 (LODR)-Change in Directorate 30 Nov - HAL Director (Engineering & R&D) Ajay Kumar Shrivastava ceases on sup",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b5ed069c-f6e5-48c4-bc41-4e30d60a9f97.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Change in Management 13 Nov - Shri Shrirang Anilrao Kothe appointed CEO of Helicopter Complex on 13 ",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0b890f44-8df3-477e-ba18-a05564dfdc30.pdf"
     }
   ]
 }
