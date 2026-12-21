@@ -3,7 +3,7 @@
   "company": "Bajaj Finance Ltd",
   "about": "About Bajaj Finance is mainly engaged in the business of lending. BFL has a diversified lending portfolio across retail, SME and commercial customers with a significant presence in urban and rural India. It also accepts public and corporate deposits and offers variety of financial services products to its customers.(Source : 202003 Annual Report Page No:124) Key Points Business Overview: [1] The company is India's largest private-sector Non-Banki",
   "source_page": "https://www.screener.in/company/BAJFINANCE/consolidated/",
-  "fetched_at": "2026-12-18T23:35:37+05:30",
+  "fetched_at": "2026-12-22T03:09:51+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -66,6 +66,10 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Change in Management 21 Dec - Rajeev Kumar appointed President – Credit Risk & Underwriting (Commerc",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5f8e8c02-6c16-42d1-a258-01f6e22127e2.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Allotment 16 Dec - Bajaj Finance allotted 1,81,500 secured NCDs at ₹1 lakh each, aggregating ₹1,823.",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bbf25abb-f313-43aa-bafe-d7cb20db3319.pdf"
     },
@@ -80,10 +84,6 @@
     {
       "label": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS 3 Dec - Bajaj Finance allots 49,00,737 shares to BFL Employee Welfare Trust",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9c569857-6fd3-4fd6-af8e-7164b6e074eb.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Allotment 3 Dec - Bajaj Finance allots ₹1,156 crore NCDs (1,15,600) at 8.70% on private placement, m",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6e764d5a-0ec6-45a6-8e79-079a1a2fd008.pdf"
     }
   ]
 }
