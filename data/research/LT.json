@@ -3,7 +3,7 @@
   "company": "Larsen & Toubro Ltd",
   "about": "About Larsen & Toubro Ltd is a multinational conglomerate which is primarily engaged in providing engineering, procurement and construction (EPC) solutions in key sectors such as Infrastructure, Hydrocarbon, Power, Process Industries and Defence, Information Technology and Financial Services in domestic and international markets. [1] Key Points Business Segments [1] a) Infrastructure Projects (47% in FY26 vs 51% in FY25): [2] The segment undertak",
   "source_page": "https://www.screener.in/company/LT/consolidated/",
-  "fetched_at": "2026-12-23T01:24:26+05:30",
+  "fetched_at": "2026-12-24T01:05:19+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -76,16 +76,16 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Newspaper Publication 23 Dec",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=835432f3-bb7b-4481-9993-9e68c113c94a.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Acquisition 22 Dec - L&T buys remaining 49% in L&T-MHI Boilers (₹561.55 Cr) and Turbine Generators (",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=059feb5e-698d-422d-9d6f-af3b6e92bbad.pdf"
     },
     {
       "label": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement 21 Dec - L&T issues notice for amalgamation of WOS L&T Power Development into ",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8019cc79-dd1a-4825-b496-2bef40161b58.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Diversification / Disinvestment 15 Dec - L&T completes sale of entire L&T Metro Rail (Hyderabad) sta",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5c03ca32-5a45-4470-ac15-eab1b68b8dff.pdf"
     }
   ]
 }

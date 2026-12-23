@@ -3,7 +3,7 @@
   "company": "Central Depository Services (India) Ltd",
   "about": "About Central Depository Services Limited is a Market Infrastructure Institution (MII), part of the capital market structure, providing services to all market participants - exchanges, clearing corporations, depository participants (DPs), issuers and investors. It is a facilitator for holding of securities in the dematerialised form and an enabler for securities transactions. [1] Key Points Business Overview: CDSL facilitates holding and transact",
   "source_page": "https://www.screener.in/company/CDSL/consolidated/",
-  "fetched_at": "2026-12-23T01:24:36+05:30",
+  "fetched_at": "2026-12-24T01:05:30+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -74,5 +74,10 @@
       "url": "https://nsearchives.nseindia.com/corporate/CDSL_06112025192633_NSEintimationtranscript_03112025_Signed.pdf"
     }
   ],
-  "recent_filings": []
+  "recent_filings": [
+    {
+      "label": "Press Release 23 Dec - CDSL becomes Asia's first listed depository to cross 20 crore demat accounts.",
+      "url": "https://nsearchives.nseindia.in/corporate/CDSL_23122026132404_PressRelease20crDematAccountssd.pdf"
+    }
+  ]
 }
