@@ -3,7 +3,7 @@
   "company": "Hindustan Aeronautics Ltd",
   "about": "About Hindustan Aeronautics Ltd (HAL), a 71.64% Government-owned Maha-Ratna CPSE, designs, manufactures, upgrades and provides lifecycle MRO for aircraft, helicopters, aero -engines, avionics /accessories and aerostructures, principally for India’s armed forces. [1] Key Points Business Segments 1) Manufacturing The five-complex model covers: 1) Fixed-wing aircraft: LCA Tejas, Su-30MKI, Do/Hindustan-228, HTT-40 and legacy fleets 2) ⁠Helicopters: A",
   "source_page": "https://www.screener.in/company/HAL/consolidated/",
-  "fetched_at": "2026-12-29T04:50:57+05:30",
+  "fetched_at": "2026-12-30T02:16:31+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -76,6 +76,10 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Change in Management 29 Dec - HAL announces superannuation of General Manager (MS) Sandip Barman eff",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1a1daa9a-360b-4586-ab49-e5aa2b3b60e3.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation 17 Dec - HAL management to meet institutional investors in Phil",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97635908-0689-4047-97e9-4a1332d0b943.pdf"
     },
@@ -86,10 +90,6 @@
     {
       "label": "Announcement under Regulation 30 (LODR)-Change in Management 4 Dec - HAL: GMs (Finance) Santosh Kumar Nayak and K T Venkatesh transferred ef",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=58285483-d2d9-42a4-8558-f7ed9c38ae8d.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Change in Directorate 30 Nov - HAL Director (Engineering & R&D) Ajay Kumar Shrivastava ceases on sup",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b5ed069c-f6e5-48c4-bc41-4e30d60a9f97.pdf"
     }
   ]
 }
