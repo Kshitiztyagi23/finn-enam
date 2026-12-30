@@ -3,7 +3,7 @@
   "company": "Bajaj Finance Ltd",
   "about": "About Bajaj Finance is mainly engaged in the business of lending. BFL has a diversified lending portfolio across retail, SME and commercial customers with a significant presence in urban and rural India. It also accepts public and corporate deposits and offers variety of financial services products to its customers.(Source : 202003 Annual Report Page No:124) Key Points Business Overview: [1] The company is India's largest private-sector Non-Banki",
   "source_page": "https://www.screener.in/company/BAJFINANCE/consolidated/",
-  "fetched_at": "2026-12-30T02:16:24+05:30",
+  "fetched_at": "2026-12-31T05:10:43+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -66,6 +66,10 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement under Regulation 30 (LODR)-Allotment 30 Dec - Bajaj Finance allots 1,12,000 NCDs at ₹1 lakh each, aggregating ₹1,120 crore, cou",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f58fb5a6-b426-4fca-b2a2-962b28971941.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Change in Management 21 Dec - Rajeev Kumar appointed President – Credit Risk & Underwriting (Commerc",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5f8e8c02-6c16-42d1-a258-01f6e22127e2.pdf"
     },
@@ -76,10 +80,6 @@
     {
       "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 7 Dec - Audio recording of investor/analyst group meet held 7 Dec ",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=086c2408-b938-4127-83d1-5910134af87b.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Investor Presentation 7 Dec - Bajaj Finance Investor Day 2026: FY27 AUM growth guided 26-28%, PAT gr",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf"
     }
   ]
 }
