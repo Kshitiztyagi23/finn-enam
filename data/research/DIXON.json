@@ -3,7 +3,7 @@
   "company": "Dixon Technologies (India) Ltd",
   "about": "About Dixon Technologies (India) Limited, incorporated in 1993 , is a Electronic Manufacturing Services (EMS) company with operations in the electronic products vertical such as consumer electronics, lighting, home appliance, closed-circuit television cameras (CCTVs), and mobile phones. It also undertakes reverse logistics operations. Besides, it manufactures security surveillance equipment, wearables & audibles, AC-PCBs. Recently, it has entered",
   "source_page": "https://www.screener.in/company/DIXON/consolidated/",
-  "fetched_at": "2026-12-31T05:10:49+05:30",
+  "fetched_at": "2027-01-01T02:01:30+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -76,6 +76,10 @@
   ],
   "recent_filings": [
     {
+      "label": "Announcement Under Regulation 30 Of SEBI LODR- ESG Rating 31 Dec - NSE Sustainability assigns Dixon Technologies ESG rating of 69 for FY2026",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a0df8158-360d-4aca-bf2f-5e18874d2902.pdf"
+    },
+    {
       "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 30 Dec - Dixon held one-on-one in-person meeting with DSP Mutual F",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2f4c5e00-569b-4bd2-8796-7849f2bedee7.pdf"
     },
@@ -86,10 +90,6 @@
     {
       "label": "Announcement Under Regulation 30 Of SEBI LODR- Updates 29 Dec - Dixon-HKC Overseas JV ceases as CPs unmet by Dec 31, 2026; LCD module busine",
       "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9329d63f-0cb1-4a46-96c2-fd40ae506977.pdf"
-    },
-    {
-      "label": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome 17 Dec - Dixon held one-on-one investor meetings with Nippon Asset",
-      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7115b5a5-ae46-410f-b8c0-9d8e2dc1b7e6.pdf"
     }
   ]
 }
