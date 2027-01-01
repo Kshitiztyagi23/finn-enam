@@ -3,7 +3,7 @@
   "company": "Eternal Ltd",
   "about": "About Incorporated in 2010, Eternal Limited (previously Zomato Limited) is one of the leading online Food Service platforms in terms of the value of food sold. Its offerings include food delivery, dining-out services, Loyalty programs, and others. As of December 31, 2020, Eternal has established a strong footprint across 23 countries with 131,233 active food delivery restaurants, 161,637 active delivery partners, and an average monthly food order",
   "source_page": "https://www.screener.in/company/ETERNAL/consolidated/",
-  "fetched_at": "2027-01-01T02:01:29+05:30",
+  "fetched_at": "2027-01-02T02:21:30+05:30",
   "quarters": {
     "quarter": "Sep 2026",
     "values": {
@@ -74,5 +74,10 @@
       "url": "https://b.zmtcdn.com/investor-relations/Q3FY26-earnings-call-transcript.pdf"
     }
   ],
-  "recent_filings": []
+  "recent_filings": [
+    {
+      "label": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS 1 Jan - Eternal Limited has informed regarding grant of stock options pursu",
+      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93e15b59-2715-411b-9b59-b67599646c2d.pdf"
+    }
+  ]
 }
